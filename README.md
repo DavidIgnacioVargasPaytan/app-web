@@ -88,4 +88,4 @@ scripts/        Capturas y verificación con Playwright
 - Sarayasi Huanaco, Jeferson Jesus
 - Vargas Paytan, David Ignacio
 
-Curso: Diseño y Evaluación de Sistemas Interactivos (IHC) — UNSA, 2026-B.
+Curso: Interacción Humano Computador (IHC) — UNSA, 2026-B.
